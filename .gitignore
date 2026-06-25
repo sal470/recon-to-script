@@ -1,0 +1,4 @@
+node_modules/
+recon-output/
+*.log
+.DS_Store
