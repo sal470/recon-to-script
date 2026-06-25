@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Recon Test Fixture</title>
+  <style>
+    .hidden { display: none; }
+    table { width: 600px; }
+    button { min-width: 60px; min-height: 24px; }
+  </style>
+</head>
+<body>
+  <!-- Exercises every selector tier the engine ranks. -->
+
+  <!-- test-id: should win over everything -->
+  <button data-testid="run-search">Search</button>
+
+  <!-- role+name only -->
+  <button>Export CSV</button>
+
+  <!-- labeled input -->
+  <label for="email">Email</label>
+  <input id="email" type="text" name="email" />
+
+  <!-- placeholder input -->
+  <input type="search" placeholder="Search address" />
+
+  <!-- framework-generated id that must be rejected as unstable -->
+  <button id="css-1a2b3c">Settings</button>
+
+  <!-- results table: repeated "Edit" buttons → need row scoping, then positional -->
+  <table>
+    <tbody>
+      <tr><td>123 Main St</td><td><button>Edit</button></td></tr>
+      <tr><td>456 Oak Ave</td><td><button>Edit</button></td></tr>
+      <tr><td>789 Pine Rd</td><td><button>Edit</button></td></tr>
+    </tbody>
+  </table>
+
+  <!-- modal hidden until the flow opens it -->
+  <button data-testid="open-modal" onclick="document.getElementById('modal').classList.remove('hidden')">Add to List</button>
+  <div id="modal" role="dialog" aria-label="Add to List" class="hidden">
+    <label for="list-name">List name</label>
+    <input id="list-name" type="text" />
+    <input type="checkbox" id="skip-trace" name="skipTrace" />
+    <label for="skip-trace">Skip trace</label>
+    <button data-testid="confirm-add">Confirm</button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "search-results",
+    "url": "https://app.example.com/search",
+    "ready": "table tbody tr",
+    "actions": []
+  },
+  {
+    "name": "add-to-list-modal",
+    "actions": [
+      { "do": "click", "selector": "button:has-text('Add to List')" },
+      { "do": "waitFor", "selector": "[role=dialog]" }
+    ],
+    "ready": "[role=dialog]"
+  },
+  {
+    "name": "skip-trace-options",
+    "actions": [
+      { "do": "check", "selector": "[role=dialog] input[type=checkbox][name='skipTrace']" },
+      { "do": "waitMs", "value": 400 }
+    ]
+  }
+]

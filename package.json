@@ -1,0 +1,26 @@
+{
+  "name": "recon-to-script",
+  "version": "1.0.0",
+  "description": "Examine a live web page for stable, verified Playwright selectors, then write or repair the automation in one pass — no coordinate clicks, no run-fail-patch loop.",
+  "license": "MIT",
+  "keywords": ["playwright", "automation", "selectors", "web-scraping", "e2e", "testing", "codegen", "accessibility"],
+  "bin": {
+    "recon": "bin/recon.js",
+    "recon-audit": "bin/recon-audit.js"
+  },
+  "scripts": {
+    "recon": "node bin/recon.js",
+    "recon:audit": "node bin/recon-audit.js",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node --test test/e2e/*.e2e.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1"
+  }
+}
