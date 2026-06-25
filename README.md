@@ -2,7 +2,7 @@
 
 > Examine a live web page for **stable, verified selectors first**, then write or repair the Playwright automation in one pass — instead of writing it blind and patching where it fails.
 
-[![CI](https://github.com/USER/recon-to-script/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/recon-to-script/actions/workflows/ci.yml)
+[![CI](https://github.com/sal470/recon-to-script/actions/workflows/ci.yml/badge.svg)](https://github.com/sal470/recon-to-script/actions/workflows/ci.yml)
 ![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
